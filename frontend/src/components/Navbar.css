@@ -1,0 +1,27 @@
+.navbar {
+  background-color: #e3f2fd;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px 0;
+  font-size: 18px;
+}
+
+.navbar a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #000000;
+}
+
+/* 👇 Aquí está la magia: el link activo */
+.navbar a.active {
+  background-color: #3289d1;
+  padding: 8px 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 119, 182, 0.4);
+}
